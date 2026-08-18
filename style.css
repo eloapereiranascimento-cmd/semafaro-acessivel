@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+    text-align: center;
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+#status {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.timer {
+    margin: 20px 0;
+    font-size: 22px;
+}
+
+#tempo {
+    font-size: 36px;
+    margin: 0 8px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 12px auto;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 3px solid #222;
+    border-radius: 10px;
+    background-color: white;
+    color: #222;
+}
+
+button:focus {
+    outline: 4px solid #005fcc;
+    outline-offset: 3px;
+}
+
+#mensagem {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* MODO DE ALTO CONTRASTE */
+
+body.alto-contraste {
+    background-color: #000;
+    color: #fff;
+}
+
+body.alto-contraste button {
+    background-color: #000;
+    color: #fff;
+    border-color: #fff;
+}
+
+body.alto-contraste button:focus {
+    outline-color: #ffff00;
+}
+
+body.alto-contraste #status {
+    text-decoration: underline;
+}
